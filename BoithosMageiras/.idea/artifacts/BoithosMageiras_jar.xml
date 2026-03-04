@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="BoithosMageiras:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/BoithosMageiras_jar</output-path>
+    <root id="archive" name="BoithosMageiras.jar">
+      <element id="module-output" name="BoithosMageiras" />
+    </root>
+  </artifact>
+</component>
